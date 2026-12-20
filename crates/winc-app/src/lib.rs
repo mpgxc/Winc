@@ -706,6 +706,7 @@ pub(crate) fn cjk_language() -> Option<&'static str> {
         winc_i18n::Locale::ZhCn => Some("zh-cn"),
         winc_i18n::Locale::ZhHant => Some("zh-hant"),
         winc_i18n::Locale::EnUs => None,
+        winc_i18n::Locale::PtBr => None,
     }
 }
 

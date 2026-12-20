@@ -522,6 +522,7 @@ pub fn sync_apple_languages(choice: winc_i18n::LocaleChoice) {
                     winc_i18n::Locale::EnUs => "en",
                     winc_i18n::Locale::ZhCn => "zh-Hans",
                     winc_i18n::Locale::ZhHant => "zh-Hant",
+                    winc_i18n::Locale::PtBr => "pt-BR",
                 };
                 let Some(lang) = ns_string(tag) else {
                     return;
