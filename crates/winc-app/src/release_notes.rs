@@ -38,6 +38,7 @@ pub(crate) fn url(locale: Locale) -> String {
         // 站点暂无繁体中文的更新日志，沿用简体中文的。
         Locale::ZhCn | Locale::ZhHant => "zh-cn.md",
         Locale::EnUs => "en.md",
+        Locale::PtBr => "en.md",
     };
     format!("{NOTES}{file}")
 }
@@ -48,6 +49,7 @@ pub(crate) fn downloads(locale: Locale) -> &'static str {
     match locale {
         Locale::ZhCn | Locale::ZhHant => "https://winc.si/zh-cn/downloads",
         Locale::EnUs => "https://winc.si/downloads",
+        Locale::PtBr => "https://winc.si/downloads",
     }
 }
 
@@ -56,6 +58,7 @@ pub(crate) fn page(locale: Locale) -> &'static str {
     match locale {
         Locale::ZhCn | Locale::ZhHant => "https://winc.si/zh-cn/downloads#changelog",
         Locale::EnUs => "https://winc.si/downloads#changelog",
+        Locale::PtBr => "https://winc.si/downloads#changelog",
     }
 }
 

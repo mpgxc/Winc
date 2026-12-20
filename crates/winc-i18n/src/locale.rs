@@ -12,14 +12,17 @@ pub enum Locale {
     ZhHant,
     /// 英文（美国）。
     EnUs,
+    /// 葡萄牙语（巴西）。
+    PtBr,
 }
 
 impl Locale {
     /// 支持的语言数量（种），等于 [`Locale::ALL`] 的长度。
-    pub const COUNT: usize = 3;
+    pub const COUNT: usize = 4;
 
     /// 全部语言，顺序与设置中列出的顺序一致。
-    pub const ALL: [Locale; Locale::COUNT] = [Locale::ZhCn, Locale::ZhHant, Locale::EnUs];
+    pub const ALL: [Locale; Locale::COUNT] =
+        [Locale::ZhCn, Locale::ZhHant, Locale::EnUs, Locale::PtBr];
 
     /// 源语言：文案首先以这种语言写成，其他语言缺少某条消息时使用这种语言的文本。
     pub const SOURCE: Locale = Locale::ZhCn;
@@ -38,6 +41,7 @@ impl Locale {
             Locale::ZhCn => "zh-CN",
             Locale::ZhHant => "zh-Hant",
             Locale::EnUs => "en-US",
+            Locale::PtBr => "pt-BR",
         }
     }
 
@@ -47,6 +51,7 @@ impl Locale {
             Locale::ZhCn => "简体中文",
             Locale::ZhHant => "繁體中文",
             Locale::EnUs => "English",
+            Locale::PtBr => "Português (Brasil)",
         }
     }
 
@@ -68,6 +73,7 @@ impl Locale {
         match langid.language.as_str() {
             "zh" | "yue" => Some(Self::chinese(&langid)),
             "en" => Some(Locale::EnUs),
+            "pt" => Some(Locale::PtBr),
             _ => None,
         }
     }
@@ -147,6 +153,7 @@ impl LocaleChoice {
         LocaleChoice::Fixed(Locale::ZhCn),
         LocaleChoice::Fixed(Locale::ZhHant),
         LocaleChoice::Fixed(Locale::EnUs),
+        LocaleChoice::Fixed(Locale::PtBr),
     ];
 
     /// 返回实际使用的语言。

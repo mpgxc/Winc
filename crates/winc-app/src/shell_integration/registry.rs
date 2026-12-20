@@ -369,6 +369,7 @@ pub(super) fn menu_labels(locale: Locale) -> (&'static str, &'static str) {
         Locale::ZhCn => ("通过 Winc 打开", "在 Winc 中打开"),
         Locale::ZhHant => ("透過 Winc 開啟", "在 Winc 中開啟"),
         Locale::EnUs => ("Open with Winc", "Open in Winc"),
+        Locale::PtBr => ("Abrir com o Winc", "Abrir no Winc"),
     }
 }
 
@@ -448,6 +449,7 @@ pub(super) fn capability_description(locale: Locale) -> &'static str {
         Locale::ZhCn => "更轻、更快、更舒适的桌面编辑器",
         Locale::ZhHant => "更輕、更快、更舒適的桌面編輯器",
         Locale::EnUs => "A lighter, faster, more comfortable desktop editor",
+        Locale::PtBr => "Um editor de desktop mais leve, rápido e confortável",
     }
 }
 

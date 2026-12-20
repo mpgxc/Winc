@@ -191,6 +191,7 @@ impl App {
             winc_i18n::Locale::ZhCn => "Simplified Chinese",
             winc_i18n::Locale::ZhHant => "Traditional Chinese",
             winc_i18n::Locale::EnUs => "English",
+            winc_i18n::Locale::PtBr => "Brazilian Portuguese",
         };
         let generating = &mut self.git.commit.generating;
         let id = generating.next;
